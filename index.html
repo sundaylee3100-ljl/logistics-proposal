@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>China Factory Docking & Logistics Upgrade — Implementation Proposal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏭</text></svg>">
+</head>
+<body>
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text" data-en="LogiSync" data-zh="智联物流">LogiSync</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#overview" data-en="Overview" data-zh="项目概览">Overview</a>
+                <a href="#architecture" data-en="Architecture" data-zh="系统架构">Architecture</a>
+                <a href="#modules" data-en="Modules" data-zh="功能模块">Modules</a>
+                <a href="#workflow" data-en="Workflow" data-zh="工作流程">Workflow</a>
+                <a href="#timeline" data-en="Timeline" data-zh="实施计划">Timeline</a>
+                <a href="#techstack" data-en="Tech Stack" data-zh="技术栈">Tech Stack</a>
+                <a href="#localization" data-en="Localization" data-zh="本地化">Localization</a>
+                <a href="#whyus" data-en="Why Us" data-zh="为什么选我们">Why Us</a>
+            </div>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" title="切换语言 / Toggle Language">
+                    <span class="lang-zh">中</span>
+                    <span class="lang-en">EN</span>
+                </button>
+                <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="hero-glow hero-glow-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span data-en="Implementation Proposal — Project #4076620" data-zh="实施方案 — 项目 #4076620">Implementation Proposal — Project #4076620</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-en="China Factory Docking" data-zh="中国工厂对接">China Factory Docking</span>
+                <span class="title-line title-accent" data-en="& Logistics Upgrade" data-zh="与物流升级">& Logistics Upgrade</span>
+            </h1>
+            <p class="hero-subtitle" data-en="End-to-end digital logistics platform connecting your factory, partners, and customers with real-time visibility and intelligent automation." data-zh="端到端数字物流平台，连接工厂、合作伙伴与客户，实现实时可视化与智能自动化。">
+                End-to-end digital logistics platform connecting your factory, partners, and customers with real-time visibility and intelligent automation.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label" data-en="Core Modules" data-zh="核心模块">Core Modules</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label" data-en="Weeks Delivery" data-zh="周交付">Weeks Delivery</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label" data-en="Languages" data-zh="语言支持">Languages</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number special">24/7</span>
+                    <span class="stat-label" data-en="Support" data-zh="售后支持">Support</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#overview" class="btn btn-primary">
+                    <span data-en="View Full Proposal" data-zh="查看完整方案">View Full Proposal</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                </a>
+                <a href="#modules" class="btn btn-outline">
+                    <span data-en="Explore Modules" data-zh="探索模块">Explore Modules</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ==================== EXECUTIVE OVERVIEW ==================== -->
+    <section id="overview" class="section section-overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="01 — OVERVIEW" data-zh="01 — 项目概览">01 — OVERVIEW</span>
+                <h2 class="section-title" data-en="Transforming Factory Logistics" data-zh="变革工厂物流">Transforming Factory Logistics</h2>
+                <p class="section-desc" data-en="A comprehensive digital platform that bridges your manufacturing operations with global sales and logistics networks." data-zh="一个综合数字平台，将您的制造运营与全球销售和物流网络无缝对接。">
+                    A comprehensive digital platform that bridges your manufacturing operations with global sales and logistics networks.
+                </p>
+            </div>
+
+            <div class="overview-grid">
+                <!-- Pain Points -->
+                <div class="overview-card card-pain">
+                    <div class="card-icon">🔴</div>
+                    <h3 data-en="Current Challenges" data-zh="当前挑战">Current Challenges</h3>
+                    <ul>
+                        <li data-en="Fragmented data across factory, logistics, and sales systems" data-zh="工厂、物流、销售系统数据分散">Fragmented data across factory, logistics, and sales systems</li>
+                        <li data-en="No real-time visibility into shipment status" data-zh="无法实时追踪货物状态">No real-time visibility into shipment status</li>
+                        <li data-en="Manual processes causing delays and material waste" data-zh="人工流程导致延误和材料浪费">Manual processes causing delays and material waste</li>
+                        <li data-en="Language barriers in cross-border operations" data-zh="跨境运营中的语言障碍">Language barriers in cross-border operations</li>
+                        <li data-en="Lack of automated reporting and analytics" data-zh="缺乏自动化报告和分析">Lack of automated reporting and analytics</li>
+                    </ul>
+                </div>
+
+                <!-- Solutions -->
+                <div class="overview-card card-solution">
+                    <div class="card-icon">🟢</div>
+                    <h3 data-en="Our Solution" data-zh="我们的方案">Our Solution</h3>
+                    <ul>
+                        <li data-en="Unified data platform with real-time synchronization" data-zh="统一数据平台，实时同步">Unified data platform with real-time synchronization</li>
+                        <li data-en="End-to-end shipment tracking with instant alerts" data-zh="全程货物追踪，即时提醒">End-to-end shipment tracking with instant alerts</li>
+                        <li data-en="Intelligent scheduling and inventory optimization" data-zh="智能排程与库存优化">Intelligent scheduling and inventory optimization</li>
+                        <li data-en="Native bilingual interface (Chinese & English)" data-zh="原生双语界面（中文与英文）">Native bilingual interface (Chinese & English)</li>
+                        <li data-en="Automated dashboards and customizable reports" data-zh="自动化仪表盘和可定制报告">Automated dashboards and customizable reports</li>
+                    </ul>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="overview-card card-metrics">
+                    <div class="card-icon">📊</div>
+                    <h3 data-en="Expected Impact" data-zh="预期效果">Expected Impact</h3>
+                    <div class="metrics-grid">
+                        <div class="metric">
+                            <span class="metric-value">40%</span>
+                            <span class="metric-label" data-en="Reduction in manual data entry" data-zh="减少手工数据录入">Reduction in manual data entry</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">60%</span>
+                            <span class="metric-label" data-en="Faster partner onboarding" data-zh="合作伙伴入驻加速">Faster partner onboarding</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">3x</span>
+                            <span class="metric-label" data-en="Improvement in reporting speed" data-zh="报告生成速度提升">Improvement in reporting speed</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">25%</span>
+                            <span class="metric-label" data-en="Reduction in material waste" data-zh="减少材料浪费">Reduction in material waste</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SYSTEM ARCHITECTURE ==================== -->
+    <section id="architecture" class="section section-architecture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="02 — ARCHITECTURE" data-zh="02 — 系统架构">02 — ARCHITECTURE</span>
+                <h2 class="section-title" data-en="System Architecture" data-zh="系统架构">System Architecture</h2>
+                <p class="section-desc" data-en="A scalable, microservices-based architecture designed for real-time data flow and multi-party collaboration." data-zh="基于微服务的可扩展架构，专为实时数据流和多方协作而设计。">
+                    A scalable, microservices-based architecture designed for real-time data flow and multi-party collaboration.
+                </p>
+            </div>
+
+            <div class="arch-diagram">
+                <!-- Layer 1: Data Sources -->
+                <div class="arch-layer">
+                    <div class="arch-layer-label" data-en="DATA SOURCES" data-zh="数据源">DATA SOURCES</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node node-source">
+                            <div class="node-icon">🏭</div>
+                            <span data-en="Factory ERP/MES" data-zh="工厂ERP/MES">Factory ERP/MES</span>
+                        </div>
+                        <div class="arch-node node-source">
+                            <div class="node-icon">📦</div>
+                            <span data-en="Warehouse WMS" data-zh="仓储WMS">Warehouse WMS</span>
+                        </div>
+                        <div class="arch-node node-source">
+                            <div class="node-icon">🚚</div>
+                            <span data-en="Logistics TMS" data-zh="物流TMS">Logistics TMS</span>
+                        </div>
+                        <div class="arch-node node-source">
+                            <div class="node-icon">🛒</div>
+                            <span data-en="Sales Channels" data-zh="销售渠道">Sales Channels</span>
+                        </div>
+                        <div class="arch-node node-source">
+                            <div class="node-icon">📡</div>
+                            <span data-en="IoT Sensors" data-zh="IoT传感器">IoT Sensors</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector arrows -->
+                <div class="arch-connectors">
+                    <div class="connector-line"></div>
+                    <div class="connector-arrow">▼</div>
+                    <div class="connector-line"></div>
+                </div>
+
+                <!-- Layer 2: Integration Hub -->
+                <div class="arch-layer">
+                    <div class="arch-layer-label" data-en="INTEGRATION HUB" data-zh="集成中心">INTEGRATION HUB</div>
+                    <div class="arch-hub">
+                        <div class="hub-center">
+                            <div class="hub-pulse"></div>
+                            <div class="hub-core">
+                                <span data-en="API Gateway" data-zh="API网关">API Gateway</span>
+                            </div>
+                        </div>
+                        <div class="hub-services">
+                            <div class="hub-service">REST API</div>
+                            <div class="hub-service">WebSocket</div>
+                            <div class="hub-service">Webhook</div>
+                            <div class="hub-service">Message Queue</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector arrows -->
+                <div class="arch-connectors">
+                    <div class="connector-line"></div>
+                    <div class="connector-arrow">▼</div>
+                    <div class="connector-line"></div>
+                </div>
+
+                <!-- Layer 3: Core Platform -->
+                <div class="arch-layer">
+                    <div class="arch-layer-label" data-en="CORE PLATFORM" data-zh="核心平台">CORE PLATFORM</div>
+                    <div class="arch-nodes arch-core-nodes">
+                        <div class="arch-node node-core">
+                            <div class="node-icon">⚙️</div>
+                            <span data-en="Workflow Engine" data-zh="工作流引擎">Workflow Engine</span>
+                        </div>
+                        <div class="arch-node node-core">
+                            <div class="node-icon">📊</div>
+                            <span data-en="Analytics Engine" data-zh="分析引擎">Analytics Engine</span>
+                        </div>
+                        <div class="arch-node node-core">
+                            <div class="node-icon">🔔</div>
+                            <span data-en="Notification Service" data-zh="通知服务">Notification Service</span>
+                        </div>
+                        <div class="arch-node node-core">
+                            <div class="node-icon">🔐</div>
+                            <span data-en="Auth & RBAC" data-zh="认证与权限">Auth & RBAC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector arrows -->
+                <div class="arch-connectors">
+                    <div class="connector-line"></div>
+                    <div class="connector-arrow">▼</div>
+                    <div class="connector-line"></div>
+                </div>
+
+                <!-- Layer 4: Presentation -->
+                <div class="arch-layer">
+                    <div class="arch-layer-label" data-en="PRESENTATION LAYER" data-zh="展示层">PRESENTATION LAYER</div>
+                    <div class="arch-nodes">
+                        <div class="arch-node node-presentation">
+                            <div class="node-icon">🖥️</div>
+                            <span data-en="Web Dashboard" data-zh="Web仪表盘">Web Dashboard</span>
+                        </div>
+                        <div class="arch-node node-presentation">
+                            <div class="node-icon">📱</div>
+                            <span data-en="Mobile App" data-zh="移动端">Mobile App</span>
+                        </div>
+                        <div class="arch-node node-presentation">
+                            <div class="node-icon">📧</div>
+                            <span data-en="Email Reports" data-zh="邮件报告">Email Reports</span>
+                        </div>
+                        <div class="arch-node node-presentation">
+                            <div class="node-icon">💬</div>
+                            <span data-en="WeChat/ DingTalk" data-zh="微信/钉钉">WeChat/ DingTalk</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arch-features">
+                <div class="arch-feature">
+                    <div class="feature-icon">🔒</div>
+                    <h4 data-en="Security First" data-zh="安全优先">Security First</h4>
+                    <p data-en="JWT authentication, role-based access control, data encryption at rest and in transit, GDPR compliance ready." data-zh="JWT认证、基于角色的访问控制、数据静态和传输加密、GDPR合规就绪。">
+                        JWT authentication, role-based access control, data encryption at rest and in transit, GDPR compliance ready.
+                    </p>
+                </div>
+                <div class="arch-feature">
+                    <div class="feature-icon">⚡</div>
+                    <h4 data-en="Real-time Sync" data-zh="实时同步">Real-time Sync</h4>
+                    <p data-en="WebSocket connections for live updates, event-driven architecture with message queues for reliable data delivery." data-zh="WebSocket实时更新、事件驱动架构配合消息队列确保可靠数据传输。">
+                        WebSocket connections for live updates, event-driven architecture with message queues for reliable data delivery.
+                    </p>
+                </div>
+                <div class="arch-feature">
+                    <div class="feature-icon">📈</div>
+                    <h4 data-en="Auto Scaling" data-zh="自动扩展">Auto Scaling</h4>
+                    <p data-en="Containerized microservices on Alibaba Cloud, auto-scaling based on traffic, 99.9% uptime SLA." data-zh="阿里云容器化微服务、基于流量自动扩展、99.9%可用性SLA。">
+                        Containerized microservices on Alibaba Cloud, auto-scaling based on traffic, 99.9% uptime SLA.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CORE MODULES ==================== -->
+    <section id="modules" class="section section-modules">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="03 — MODULES" data-zh="03 — 功能模块">03 — MODULES</span>
+                <h2 class="section-title" data-en="Core Modules" data-zh="核心功能模块">Core Modules</h2>
+                <p class="section-desc" data-en="Five integrated modules that cover the complete logistics lifecycle from factory floor to customer delivery." data-zh="五个集成模块，覆盖从工厂车间到客户交付的完整物流生命周期。">
+                    Five integrated modules that cover the complete logistics lifecycle from factory floor to customer delivery.
+                </p>
+            </div>
+
+            <div class="modules-showcase">
+                <!-- Module 1 -->
+                <div class="module-card" data-module="1">
+                    <div class="module-header">
+                        <div class="module-number">01</div>
+                        <div class="module-icon">🔗</div>
+                        <h3 data-en="Platform Integration Hub" data-zh="平台集成中心">Platform Integration Hub</h3>
+                        <p class="module-tagline" data-en="Unified data, seamless connections" data-zh="统一数据，无缝连接">Unified data, seamless connections</p>
+                    </div>
+                    <div class="module-body">
+                        <div class="module-description">
+                            <p data-en="The central nervous system of the platform — connects all data sources, normalizes information, and ensures consistent data flow across the entire supply chain." data-zh="平台的中枢神经系统——连接所有数据源，标准化信息，确保整个供应链的数据一致流动。">
+                                The central nervous system of the platform — connects all data sources, normalizes information, and ensures consistent data flow across the entire supply chain.
+                            </p>
+                        </div>
+                        <div class="module-features">
+                            <h4 data-en="Key Features" data-zh="核心功能">Key Features</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Multi-Source Data Ingestion" data-zh="多源数据采集">Multi-Source Data Ingestion</strong>
+                                        <p data-en="Connect to ERP (SAP, Oracle, Kingdee), WMS, TMS, and e-commerce platforms via pre-built connectors or custom APIs." data-zh="通过预置连接器或自定义API对接ERP（SAP、Oracle、金蝶）、WMS、TMS和电商平台。">
+                                            Connect to ERP (SAP, Oracle, Kingdee), WMS, TMS, and e-commerce platforms via pre-built connectors or custom APIs.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Data Normalization Engine" data-zh="数据标准化引擎">Data Normalization Engine</strong>
+                                        <p data-en="Automatically standardizes units, formats, and codes across different systems — converting between measurement systems, currency, and product SKUs." data-zh="自动标准化不同系统间的单位、格式和代码——转换计量系统、货币和产品SKU。">
+                                            Automatically standardizes units, formats, and codes across different systems — converting between measurement systems, currency, and product SKUs.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Partner Onboarding Portal" data-zh="合作伙伴入驻门户">Partner Onboarding Portal</strong>
+                                        <p data-en="Self-service portal for logistics partners and distributors to register, configure their integrations, and start exchanging data within hours." data-zh="物流合作伙伴和分销商自助注册门户，配置集成并在数小时内开始数据交换。">
+                                            Self-service portal for logistics partners and distributors to register, configure their integrations, and start exchanging data within hours.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Real-time Sync Engine" data-zh="实时同步引擎">Real-time Sync Engine</strong>
+                                        <p data-en="Event-driven architecture with conflict resolution, ensuring data consistency even during network interruptions." data-zh="事件驱动架构配合冲突解决机制，即使网络中断也能确保数据一致性。">
+                                            Event-driven architecture with conflict resolution, ensuring data consistency even during network interruptions.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="module-tech">
+                            <h4 data-en="Technology" data-zh="技术方案">Technology</h4>
+                            <div class="tech-tags">
+                                <span>REST API</span>
+                                <span>GraphQL</span>
+                                <span>WebSocket</span>
+                                <span>Apache Kafka</span>
+                                <span>Redis Streams</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="module-card" data-module="2">
+                    <div class="module-header">
+                        <div class="module-number">02</div>
+                        <div class="module-icon">⚙️</div>
+                        <h3 data-en="Workflow Optimization Engine" data-zh="工作流优化引擎">Workflow Optimization Engine</h3>
+                        <p class="module-tagline" data-en="Eliminate waste, maximize efficiency" data-zh="消除浪费，最大化效率">Eliminate waste, maximize efficiency</p>
+                    </div>
+                    <div class="module-body">
+                        <div class="module-description">
+                            <p data-en="Analyzes current workflows, identifies bottlenecks and waste, and provides data-driven recommendations for process improvement." data-zh="分析当前工作流，识别瓶颈和浪费，提供数据驱动的流程改进建议。">
+                                Analyzes current workflows, identifies bottlenecks and waste, and provides data-driven recommendations for process improvement.
+                            </p>
+                        </div>
+                        <div class="module-features">
+                            <h4 data-en="Key Features" data-zh="核心功能">Key Features</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Process Mining" data-zh="流程挖掘">Process Mining</strong>
+                                        <p data-en="Automatically discovers actual workflows from system logs, comparing designed vs. actual processes to find deviations." data-zh="从系统日志自动发现实际工作流，对比设计流程与实际流程的偏差。">
+                                            Automatically discovers actual workflows from system logs, comparing designed vs. actual processes to find deviations.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Waste Detection" data-zh="浪费检测">Waste Detection</strong>
+                                        <p data-en="Identifies the 8 wastes (DOWNTIME) in your operations: Defects, Overproduction, Waiting, Non-utilized talent, Transportation, Inventory, Motion, Extra-processing." data-zh="识别运营中的8大浪费（DOWNTIME）：缺陷、过度生产、等待、人才浪费、运输、库存、动作、过度加工。">
+                                            Identifies the 8 wastes (DOWNTIME) in your operations: Defects, Overproduction, Waiting, Non-utilized talent, Transportation, Inventory, Motion, Extra-processing.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Smart Scheduling" data-zh="智能排程">Smart Scheduling</strong>
+                                        <p data-en="AI-powered production scheduling that balances capacity, demand, and material availability to minimize idle time." data-zh="AI驱动的生产排程，平衡产能、需求和材料可用性，最小化闲置时间。">
+                                            AI-powered production scheduling that balances capacity, demand, and material availability to minimize idle time.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Continuous Improvement Tracker" data-zh="持续改进追踪">Continuous Improvement Tracker</strong>
+                                        <p data-en="Monitors KPIs over time, tracks improvement initiatives, and measures ROI of process changes." data-zh="长期监控KPI，追踪改进计划，衡量流程变更的投资回报率。">
+                                            Monitors KPIs over time, tracks improvement initiatives, and measures ROI of process changes.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="module-tech">
+                            <h4 data-en="Technology" data-zh="技术方案">Technology</h4>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>Scikit-learn</span>
+                                <span>Apache Airflow</span>
+                                <span>Process Mining</span>
+                                <span>LP Solver</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="module-card" data-module="3">
+                    <div class="module-header">
+                        <div class="module-number">03</div>
+                        <div class="module-icon">📊</div>
+                        <h3 data-en="Real-time Dashboard & Analytics" data-zh="实时仪表盘与分析">Real-time Dashboard & Analytics</h3>
+                        <p class="module-tagline" data-en="See everything, decide faster" data-zh="全局可视，快速决策">See everything, decide faster</p>
+                    </div>
+                    <div class="module-body">
+                        <div class="module-description">
+                            <p data-en="A comprehensive command center providing real-time visibility into inventory, shipments, and delivery performance with actionable insights." data-zh="综合指挥中心，提供库存、货物和配送绩效的实时可视化，附带可执行洞察。">
+                            A comprehensive command center providing real-time visibility into inventory, shipments, and delivery performance with actionable insights.
+                            </p>
+                        </div>
+                        <div class="module-features">
+                            <h4 data-en="Key Features" data-zh="核心功能">Key Features</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Live Inventory Dashboard" data-zh="实时库存仪表盘">Live Inventory Dashboard</strong>
+                                        <p data-en="Real-time inventory levels across all warehouses, with low-stock alerts, reorder suggestions, and trend analysis." data-zh="所有仓库的实时库存水平，包含低库存预警、补货建议和趋势分析。">
+                                            Real-time inventory levels across all warehouses, with low-stock alerts, reorder suggestions, and trend analysis.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Shipment Tracking Map" data-zh="货物追踪地图">Shipment Tracking Map</strong>
+                                        <p data-en="Interactive map showing all shipments in transit, with ETA predictions, delay alerts, and carrier performance metrics." data-zh="交互式地图显示所有在途货物，包含ETA预测、延误提醒和承运商绩效指标。">
+                                            Interactive map showing all shipments in transit, with ETA predictions, delay alerts, and carrier performance metrics.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Delivery Performance KPIs" data-zh="配送绩效KPI">Delivery Performance KPIs</strong>
+                                        <p data-en="On-time delivery rate, order accuracy, cost per shipment, and customer satisfaction scores — all updated in real-time." data-zh="准时送达率、订单准确率、每单成本和客户满意度评分——全部实时更新。">
+                                            On-time delivery rate, order accuracy, cost per shipment, and customer satisfaction scores — all updated in real-time.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Automated Reports" data-zh="自动化报告">Automated Reports</strong>
+                                        <p data-en="Schedule daily/weekly/monthly reports delivered via email or WeChat. Export to PDF, Excel, or shareable links." data-zh="设置每日/每周/月度报告，通过邮件或微信推送。导出PDF、Excel或可分享链接。">
+                                            Schedule daily/weekly/monthly reports delivered via email or WeChat. Export to PDF, Excel, or shareable links.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="module-tech">
+                            <h4 data-en="Technology" data-zh="技术方案">Technology</h4>
+                            <div class="tech-tags">
+                                <span>React</span>
+                                <span>D3.js</span>
+                                <span>ECharts</span>
+                                <span>WebSocket</span>
+                                <span>Redis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="module-card" data-module="4">
+                    <div class="module-header">
+                        <div class="module-number">04</div>
+                        <div class="module-icon">📚</div>
+                        <h3 data-en="Documentation & Training System" data-zh="文档与培训系统">Documentation & Training System</h3>
+                        <p class="module-tagline" data-en="Knowledge transfer, team empowerment" data-zh="知识转移，团队赋能">Knowledge transfer, team empowerment</p>
+                    </div>
+                    <div class="module-body">
+                        <div class="module-description">
+                            <p data-en="Comprehensive bilingual documentation and structured training programs to ensure your team can operate and maintain the system with confidence." data-zh="全面的双语文档和结构化培训计划，确保您的团队能够自信地操作和维护系统。">
+                            Comprehensive bilingual documentation and structured training programs to ensure your team can operate and maintain the system with confidence.
+                            </p>
+                        </div>
+                        <div class="module-features">
+                            <h4 data-en="Key Features" data-zh="核心功能">Key Features</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Interactive Knowledge Base" data-zh="交互式知识库">Interactive Knowledge Base</strong>
+                                        <p data-en="Searchable wiki with step-by-step guides, video tutorials, and FAQ — available in both Chinese and English." data-zh="可搜索的知识库，包含分步指南、视频教程和FAQ——中英文双语可用。">
+                                            Searchable wiki with step-by-step guides, video tutorials, and FAQ — available in both Chinese and English.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Role-based Training Paths" data-zh="基于角色的培训路径">Role-based Training Paths</strong>
+                                        <p data-en="Customized training modules for different roles: operators, managers, and administrators — with progress tracking." data-zh="针对不同角色的定制培训模块：操作员、管理员和主管——含进度追踪。">
+                                            Customized training modules for different roles: operators, managers, and administrators — with progress tracking.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Video Tutorial Library" data-zh="视频教程库">Video Tutorial Library</strong>
+                                        <p data-en="Professional screen-recorded tutorials with Chinese narration and English subtitles, covering all key workflows." data-zh="专业录屏教程，中文配音英文字幕，覆盖所有关键工作流。">
+                                            Professional screen-recorded tutorials with Chinese narration and English subtitles, covering all key workflows.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="In-App Guidance" data-zh="应用内引导">In-App Guidance</strong>
+                                        <p data-en="Contextual tooltips, walkthroughs, and onboarding flows built directly into the platform interface." data-zh="上下文提示、操作引导和入门流程直接内置于平台界面中。">
+                                            Contextual tooltips, walkthroughs, and onboarding flows built directly into the platform interface.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="module-tech">
+                            <h4 data-en="Technology" data-zh="技术方案">Technology</h4>
+                            <div class="tech-tags">
+                                <span>Next.js</span>
+                                <span>i18n</span>
+                                <span>MDX</span>
+                                <span>Loom</span>
+                                <span>WalkMe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="module-card" data-module="5">
+                    <div class="module-header">
+                        <div class="module-number">05</div>
+                        <div class="module-icon">🛡️</div>
+                        <h3 data-en="After-sales Support Portal" data-zh="售后支持门户">After-sales Support Portal</h3>
+                        <p class="module-tagline" data-en="Responsive support, continuous improvement" data-zh="响应式支持，持续改进">Responsive support, continuous improvement</p>
+                    </div>
+                    <div class="module-body">
+                        <div class="module-description">
+                            <p data-en="A dedicated support system ensuring fast issue resolution and continuous platform optimization after go-live." data-zh="专用支持系统，确保上线后快速问题解决和持续平台优化。">
+                            A dedicated support system ensuring fast issue resolution and continuous platform optimization after go-live.
+                            </p>
+                        </div>
+                        <div class="module-features">
+                            <h4 data-en="Key Features" data-zh="核心功能">Key Features</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Multi-channel Support" data-zh="多渠道支持">Multi-channel Support</strong>
+                                        <p data-en="Reach us via email, WeChat, DingTalk, or the in-app ticket system. Response within 4 hours during business days." data-zh="通过邮件、微信、钉钉或应用内工单系统联系我们。工作日4小时内响应。">
+                                            Reach us via email, WeChat, DingTalk, or the in-app ticket system. Response within 4 hours during business days.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Bug Tracking & Resolution" data-zh="缺陷追踪与解决">Bug Tracking & Resolution</strong>
+                                        <p data-en="Transparent issue tracking with priority-based SLA: Critical (4h), High (8h), Medium (24h), Low (72h)." data-zh="透明的问题追踪，基于优先级的SLA：紧急（4小时）、高（8小时）、中（24小时）、低（72小时）。">
+                                            Transparent issue tracking with priority-based SLA: Critical (4h), High (8h), Medium (24h), Low (72h).
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Feature Request Pipeline" data-zh="功能需求管道">Feature Request Pipeline</strong>
+                                        <p data-en="Submit and vote on feature requests. Monthly review cycles ensure the platform evolves with your business needs." data-zh="提交和投票功能需求。月度评审周期确保平台随业务需求演进。">
+                                            Submit and vote on feature requests. Monthly review cycles ensure the platform evolves with your business needs.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-check">✓</span>
+                                    <div>
+                                        <strong data-en="Health Monitoring" data-zh="健康监控">Health Monitoring</strong>
+                                        <p data-en="24/7 automated system health monitoring with instant alerts for any anomalies or performance degradation." data-zh="7×24小时自动系统健康监控，异常或性能下降即时告警。">
+                                            24/7 automated system health monitoring with instant alerts for any anomalies or performance degradation.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="module-tech">
+                            <h4 data-en="Technology" data-zh="技术方案">Technology</h4>
+                            <div class="tech-tags">
+                                <span>Jira</span>
+                                <span>Sentry</span>
+                                <span>Prometheus</span>
+                                <span>Grafana</span>
+                                <span>PagerDuty</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WORKFLOW ==================== -->
+    <section id="workflow" class="section section-workflow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="04 — WORKFLOW" data-zh="04 — 工作流程">04 — WORKFLOW</span>
+                <h2 class="section-title" data-en="Implementation Workflow" data-zh="实施工作流程">Implementation Workflow</h2>
+                <p class="section-desc" data-en="A structured, transparent process that ensures quality delivery at every stage." data-zh="结构化、透明的流程，确保每个阶段的高质量交付。">
+                    A structured, transparent process that ensures quality delivery at every stage.
+                </p>
+            </div>
+
+            <div class="workflow-container">
+                <div class="workflow-line"></div>
+
+                <div class="workflow-step" data-step="1">
+                    <div class="step-marker">
+                        <div class="step-number">1</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 data-en="Discovery & Assessment" data-zh="调研与评估">Discovery & Assessment</h3>
+                            <span class="step-duration" data-en="Week 1-2" data-zh="第1-2周">Week 1-2</span>
+                        </div>
+                        <p data-en="Deep-dive into your current operations, systems, and pain points. We map every data source, workflow, and stakeholder interaction to build a complete picture." data-zh="深入了解当前运营、系统和痛点。我们映射每个数据源、工作流和利益相关者交互，构建完整画像。">
+                            Deep-dive into your current operations, systems, and pain points. We map every data source, workflow, and stakeholder interaction to build a complete picture.
+                        </p>
+                        <div class="step-deliverables">
+                            <span class="deliverable-tag" data-en="📄 System Audit Report" data-zh="📄 系统审计报告">📄 System Audit Report</span>
+                            <span class="deliverable-tag" data-en="🗺️ Data Flow Map" data-zh="🗺️ 数据流图">🗺️ Data Flow Map</span>
+                            <span class="deliverable-tag" data-en="📋 Requirements Doc" data-zh="📋 需求文档">📋 Requirements Doc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-step" data-step="2">
+                    <div class="step-marker">
+                        <div class="step-number">2</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 data-en="Architecture & Design" data-zh="架构与设计">Architecture & Design</h3>
+                            <span class="step-duration" data-en="Week 2-3" data-zh="第2-3周">Week 2-3</span>
+                        </div>
+                        <p data-en="Design the system architecture, database schema, API contracts, and UI/UX wireframes. Review with stakeholders before implementation." data-zh="设计系统架构、数据库模式、API契约和UI/UX线框图。在实施前与利益相关者评审。">
+                            Design the system architecture, database schema, API contracts, and UI/UX wireframes. Review with stakeholders before implementation.
+                        </p>
+                        <div class="step-deliverables">
+                            <span class="deliverable-tag" data-en="🏗️ Architecture Doc" data-zh="🏗️ 架构文档">🏗️ Architecture Doc</span>
+                            <span class="deliverable-tag" data-en="🎨 UI Wireframes" data-zh="🎨 UI线框图">🎨 UI Wireframes</span>
+                            <span class="deliverable-tag" data-en="📐 API Spec" data-zh="📐 API规范">📐 API Spec</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-step" data-step="3">
+                    <div class="step-marker">
+                        <div class="step-number">3</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 data-en="Iterative Development" data-zh="迭代开发">Iterative Development</h3>
+                            <span class="step-duration" data-en="Week 3-8" data-zh="第3-8周">Week 3-8</span>
+                        </div>
+                        <p data-en="Two-week sprint cycles with working demos at each milestone. Continuous integration ensures code quality and early issue detection." data-zh="两周冲刺周期，每个里程碑都有可工作演示。持续集成确保代码质量和早期问题检测。">
+                            Two-week sprint cycles with working demos at each milestone. Continuous integration ensures code quality and early issue detection.
+                        </p>
+                        <div class="step-deliverables">
+                            <span class="deliverable-tag" data-en="💻 Working Software" data-zh="💻 可运行软件">💻 Working Software</span>
+                            <span class="deliverable-tag" data-en="🔄 Sprint Demos" data-zh="🔄 冲刺演示">🔄 Sprint Demos</span>
+                            <span class="deliverable-tag" data-en="📊 Progress Reports" data-zh="📊 进度报告">📊 Progress Reports</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-step" data-step="4">
+                    <div class="step-marker">
+                        <div class="step-number">4</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 data-en="Training & Knowledge Transfer" data-zh="培训与知识转移">Training & Knowledge Transfer</h3>
+                            <span class="step-duration" data-en="Week 8-10" data-zh="第8-10周">Week 8-10</span>
+                        </div>
+                        <p data-en="Parallel to development — build documentation, create training materials, and conduct workshops with your team to ensure smooth adoption." data-zh="与开发并行——编写文档、制作培训材料、与团队开展研讨会，确保顺利采用。">
+                            Parallel to development — build documentation, create training materials, and conduct workshops with your team to ensure smooth adoption.
+                        </p>
+                        <div class="step-deliverables">
+                            <span class="deliverable-tag" data-en="📚 User Manual" data-zh="📚 用户手册">📚 User Manual</span>
+                            <span class="deliverable-tag" data-en="🎬 Video Tutorials" data-zh="🎬 视频教程">🎬 Video Tutorials</span>
+                            <span class="deliverable-tag" data-en="🎓 Training Sessions" data-zh="🎓 培训课程">🎓 Training Sessions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-step" data-step="5">
+                    <div class="step-marker">
+                        <div class="step-number">5</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 data-en="UAT & Go-Live" data-zh="用户验收与上线">UAT & Go-Live</h3>
+                            <span class="step-duration" data-en="Week 10-12" data-zh="第10-12周">Week 10-12</span>
+                        </div>
+                        <p data-en="Comprehensive user acceptance testing, bug fixes, performance optimization, and staged rollout with rollback plan." data-zh="全面的用户验收测试、缺陷修复、性能优化和分阶段上线，含回滚计划。">
+                            Comprehensive user acceptance testing, bug fixes, performance optimization, and staged rollout with rollback plan.
+                        </p>
+                        <div class="step-deliverables">
+                            <span class="deliverable-tag" data-en="✅ UAT Report" data-zh="✅ UAT报告">✅ UAT Report</span>
+                            <span class="deliverable-tag" data-en="🚀 Go-Live Plan" data-zh="🚀 上线计划">🚀 Go-Live Plan</span>
+                            <span class="deliverable-tag" data-en="🛡️ Rollback Plan" data-zh="🛡️ 回滚计划">🛡️ Rollback Plan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TIMELINE ==================== -->
+    <section id="timeline" class="section section-timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="05 — TIMELINE" data-zh="05 — 实施计划">05 — TIMELINE</span>
+                <h2 class="section-title" data-en="Implementation Timeline" data-zh="实施时间表">Implementation Timeline</h2>
+                <p class="section-desc" data-en="12 weeks from kickoff to go-live, with clear milestones and deliverables at each phase." data-zh="从启动到上线共12周，每个阶段都有明确的里程碑和交付物。">
+                    12 weeks from kickoff to go-live, with clear milestones and deliverables at each phase.
+                </p>
+            </div>
+
+            <div class="timeline-visual">
+                <!-- Gantt-like chart -->
+                <div class="gantt-chart">
+                    <div class="gantt-header">
+                        <div class="gantt-label"></div>
+                        <div class="gantt-weeks">
+                            <span>W1</span><span>W2</span><span>W3</span><span>W4</span>
+                            <span>W5</span><span>W6</span><span>W7</span><span>W8</span>
+                            <span>W9</span><span>W10</span><span>W11</span><span>W12</span>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Discovery & Assessment" data-zh="调研与评估">Discovery & Assessment</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase1" style="grid-column: 1 / 3;">
+                                <span data-en="Research" data-zh="调研">Research</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Architecture & Design" data-zh="架构与设计">Architecture & Design</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase2" style="grid-column: 2 / 4;">
+                                <span data-en="Design" data-zh="设计">Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Platform Integration" data-zh="平台集成">Platform Integration</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase3a" style="grid-column: 3 / 7;">
+                                <span data-en="Integration" data-zh="集成">Integration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Dashboard & Analytics" data-zh="仪表盘与分析">Dashboard & Analytics</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase3b" style="grid-column: 4 / 8;">
+                                <span data-en="Dashboard" data-zh="仪表盘">Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Workflow Optimization" data-zh="工作流优化">Workflow Optimization</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase3c" style="grid-column: 5 / 9;">
+                                <span data-en="Optimization" data-zh="优化">Optimization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Documentation & Training" data-zh="文档与培训">Documentation & Training</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase4" style="grid-column: 6 / 10;">
+                                <span data-en="Training" data-zh="培训">Training</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="UAT & Go-Live" data-zh="验收与上线">UAT & Go-Live</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase5" style="grid-column: 9 / 13;">
+                                <span data-en="Launch" data-zh="上线">Launch</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gantt-row">
+                        <div class="gantt-row-label" data-en="Post-launch Support" data-zh="上线后支持">Post-launch Support</div>
+                        <div class="gantt-bar-container">
+                            <div class="gantt-bar bar-phase6" style="grid-column: 11 / 13;">
+                                <span data-en="Support" data-zh="支持">Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestones -->
+                <div class="milestones">
+                    <h3 data-en="Key Milestones" data-zh="关键里程碑">Key Milestones</h3>
+                    <div class="milestone-list">
+                        <div class="milestone">
+                            <div class="milestone-marker"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 2" data-zh="第2周">Week 2</span>
+                                <span class="milestone-text" data-en="Requirements Sign-off" data-zh="需求确认签字">Requirements Sign-off</span>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-marker"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 4" data-zh="第4周">Week 4</span>
+                                <span class="milestone-text" data-en="Architecture Review" data-zh="架构评审">Architecture Review</span>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-marker"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 6" data-zh="第6周">Week 6</span>
+                                <span class="milestone-text" data-en="Alpha Release — Core Modules" data-zh="Alpha版发布——核心模块">Alpha Release — Core Modules</span>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-marker"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 8" data-zh="第8周">Week 8</span>
+                                <span class="milestone-text" data-en="Beta Release — Full Platform" data-zh="Beta版发布——完整平台">Beta Release — Full Platform</span>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-marker"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 10" data-zh="第10周">Week 10</span>
+                                <span class="milestone-text" data-en="Training Complete" data-zh="培训完成">Training Complete</span>
+                            </div>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-marker milestone-final"></div>
+                            <div class="milestone-info">
+                                <span class="milestone-week" data-en="Week 12" data-zh="第12周">Week 12</span>
+                                <span class="milestone-text" data-en="🚀 Production Go-Live" data-zh="🚀 正式上线">🚀 Production Go-Live</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TECH STACK ==================== -->
+    <section id="techstack" class="section section-techstack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="06 — TECH STACK" data-zh="06 — 技术栈">06 — TECH STACK</span>
+                <h2 class="section-title" data-en="Technology Stack" data-zh="技术栈选型">Technology Stack</h2>
+                <p class="section-desc" data-en="Battle-tested technologies chosen for reliability, scalability, and rapid development." data-zh="经过实战检验的技术选型，兼顾可靠性、可扩展性和快速开发。">
+                    Battle-tested technologies chosen for reliability, scalability, and rapid development.
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <div class="tech-category-header">
+                        <span class="tech-category-icon">🎨</span>
+                        <h3 data-en="Frontend" data-zh="前端">Frontend</h3>
+                    </div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <strong>React 18+</strong>
+                            <p data-en="Component-based UI with hooks, concurrent features for smooth real-time updates." data-zh="基于组件的UI，Hooks支持，并发特性确保实时更新流畅。">
+                                Component-based UI with hooks, concurrent features for smooth real-time updates.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Next.js 14+</strong>
+                            <p data-en="Server-side rendering, API routes, and optimized builds for global performance." data-zh="服务端渲染、API路由和优化构建，确保全球访问性能。">
+                                Server-side rendering, API routes, and optimized builds for global performance.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>TailwindCSS</strong>
+                            <p data-en="Utility-first CSS for rapid, consistent UI development." data-zh="实用优先的CSS框架，快速开发一致的界面。">
+                                Utility-first CSS for rapid, consistent UI development.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>ECharts + D3.js</strong>
+                            <p data-en="Rich interactive charts and custom data visualizations." data-zh="丰富的交互式图表和自定义数据可视化。">
+                                Rich interactive charts and custom data visualizations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category">
+                    <div class="tech-category-header">
+                        <span class="tech-category-icon">⚙️</span>
+                        <h3 data-en="Backend" data-zh="后端">Backend</h3>
+                    </div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <strong>Node.js + NestJS</strong>
+                            <p data-en="Enterprise-grade Node.js framework with TypeScript, dependency injection, and modular architecture." data-zh="企业级Node.js框架，TypeScript支持，依赖注入和模块化架构。">
+                                Enterprise-grade Node.js framework with TypeScript, dependency injection, and modular architecture.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Python + FastAPI</strong>
+                            <p data-en="High-performance API for AI/ML workloads, analytics, and data processing pipelines." data-zh="高性能API，用于AI/ML工作负载、分析和数据处理管道。">
+                                High-performance API for AI/ML workloads, analytics, and data processing pipelines.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Apache Kafka</strong>
+                            <p data-en="Event streaming for real-time data synchronization across all services." data-zh="事件流处理，实现所有服务间的实时数据同步。">
+                                Event streaming for real-time data synchronization across all services.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category">
+                    <div class="tech-category-header">
+                        <span class="tech-category-icon">🗄️</span>
+                        <h3 data-en="Data & Storage" data-zh="数据与存储">Data & Storage</h3>
+                    </div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <strong>PostgreSQL</strong>
+                            <p data-en="Primary relational database with JSON support for flexible schemas." data-zh="主关系数据库，支持JSON的灵活模式。">
+                                Primary relational database with JSON support for flexible schemas.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Redis</strong>
+                            <p data-en="Caching, session management, and real-time pub/sub for instant updates." data-zh="缓存、会话管理和实时发布/订阅，实现即时更新。">
+                                Caching, session management, and real-time pub/sub for instant updates.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>ClickHouse</strong>
+                            <p data-en="Columnar analytics database for fast report generation on large datasets." data-zh="列式分析数据库，大数据集快速报告生成。">
+                                Columnar analytics database for fast report generation on large datasets.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-category">
+                    <div class="tech-category-header">
+                        <span class="tech-category-icon">☁️</span>
+                        <h3 data-en="Infrastructure" data-zh="基础设施">Infrastructure</h3>
+                    </div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <strong>Alibaba Cloud</strong>
+                            <p data-en="Primary hosting in mainland China for low latency. ECS, RDS, OSS, and CDN." data-zh="中国大陆主托管，低延迟。ECS、RDS、OSS和CDN。">
+                                Primary hosting in mainland China for low latency. ECS, RDS, OSS, and CDN.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Docker + K8s</strong>
+                            <p data-en="Containerized deployment with auto-scaling and self-healing capabilities." data-zh="容器化部署，自动扩展和自愈能力。">
+                                Containerized deployment with auto-scaling and self-healing capabilities.
+                            </p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>GitHub Actions</strong>
+                            <p data-en="CI/CD pipelines for automated testing, building, and deployment." data-zh="CI/CD管道，自动化测试、构建和部署。">
+                                CI/CD pipelines for automated testing, building, and deployment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LOCALIZATION ==================== -->
+    <section id="localization" class="section section-localization">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="07 — LOCALIZATION" data-zh="07 — 本地化">07 — LOCALIZATION</span>
+                <h2 class="section-title" data-en="China-First Localization" data-zh="中国优先的本地化">China-First Localization</h2>
+                <p class="section-desc" data-en="Not just translation — true localization that respects Chinese business culture and operational practices." data-zh="不仅仅是翻译——真正的本地化，尊重中国商业文化和运营实践。">
+                    Not just translation — true localization that respects Chinese business culture and operational practices.
+                </p>
+            </div>
+
+            <div class="localization-grid">
+                <div class="loc-card">
+                    <div class="loc-icon">🌐</div>
+                    <h3 data-en="Bilingual Interface" data-zh="双语界面">Bilingual Interface</h3>
+                    <p data-en="Full Chinese and English support with one-click language switching. All labels, messages, notifications, and reports are natively bilingual." data-zh="完整的中英文支持，一键切换语言。所有标签、消息、通知和报告原生双语。">
+                        Full Chinese and English support with one-click language switching. All labels, messages, notifications, and reports are natively bilingual.
+                    </p>
+                    <div class="loc-demo">
+                        <div class="lang-preview">
+                            <div class="lang-card active" id="langPreviewEn">
+                                <div class="lang-flag">🇺🇸</div>
+                                <span>English</span>
+                                <div class="lang-sample">Inventory Level: 1,234 units</div>
+                            </div>
+                            <div class="lang-card" id="langPreviewZh">
+                                <div class="lang-flag">🇨🇳</div>
+                                <span>中文</span>
+                                <div class="lang-sample">库存水平：1,234 件</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="loc-card">
+                    <div class="loc-icon">💬</div>
+                    <h3 data-en="Chinese Ecosystem" data-zh="中国生态集成">Chinese Ecosystem</h3>
+                    <p data-en="Native integration with WeChat, DingTalk, Alipay, and Chinese logistics APIs (SF Express, ZTO, Cainiao)." data-zh="原生集成微信、钉钉、支付宝和中国物流API（顺丰、中通、菜鸟）。">
+                        Native integration with WeChat, DingTalk, Alipay, and Chinese logistics APIs (SF Express, ZTO, Cainiao).
+                    </p>
+                    <div class="ecosystem-logos">
+                        <div class="eco-item">微信</div>
+                        <div class="eco-item">钉钉</div>
+                        <div class="eco-item">支付宝</div>
+                        <div class="eco-item">顺丰</div>
+                        <div class="eco-item">菜鸟</div>
+                    </div>
+                </div>
+
+                <div class="loc-card">
+                    <div class="loc-icon">📋</div>
+                    <h3 data-en="Compliance & Standards" data-zh="合规与标准">Compliance & Standards</h3>
+                    <p data-en="Built with Chinese regulatory requirements in mind: GB standards, PIPL data privacy, ICP filing support, and Chinese payment gateways." data-zh="考虑中国监管要求构建：GB标准、PIPL数据隐私、ICP备案支持和中国支付网关。">
+                        Built with Chinese regulatory requirements in mind: GB standards, PIPL data privacy, ICP filing support, and Chinese payment gateways.
+                    </p>
+                </div>
+
+                <div class="loc-card">
+                    <div class="loc-icon">🤝</div>
+                    <h3 data-en="Local Support Team" data-zh="本地支持团队">Local Support Team</h3>
+                    <p data-en="Support team operating in China time zone (CST), available via WeChat and DingTalk. Cultural and language alignment for faster resolution." data-zh="支持团队在中国时区（CST）运营，通过微信和钉钉联系。文化和语言对齐，更快解决问题。">
+                        Support team operating in China time zone (CST), available via WeChat and DingTalk. Cultural and language alignment for faster resolution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY US ==================== -->
+    <section id="whyus" class="section section-whyus">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="08 — WHY US" data-zh="08 — 为什么选我们">08 — WHY US</span>
+                <h2 class="section-title" data-en="Why Choose Us" data-zh="为什么选择我们">Why Choose Us</h2>
+                <p class="section-desc" data-en="We combine deep technical expertise with on-the-ground China operations experience." data-zh="我们将深厚的技术专业知识与中国的实地运营经验相结合。">
+                    We combine deep technical expertise with on-the-ground China operations experience.
+                </p>
+            </div>
+
+            <div class="whyus-grid">
+                <div class="whyus-card">
+                    <div class="whyus-number">01</div>
+                    <h3 data-en="China Operations Expertise" data-zh="中国运营专业知识">China Operations Expertise</h3>
+                    <p data-en="We don't just build software — we understand Chinese manufacturing operations, logistics networks, and business culture. Our team has direct experience with factory-floor integrations in Guangdong, Zhejiang, and Shanghai." data-zh="我们不仅开发软件——我们理解中国制造运营、物流网络和商业文化。我们的团队在广东、浙江和上海有直接的工厂集成经验。">
+                        We don't just build software — we understand Chinese manufacturing operations, logistics networks, and business culture. Our team has direct experience with factory-floor integrations in Guangdong, Zhejiang, and Shanghai.
+                    </p>
+                </div>
+
+                <div class="whyus-card">
+                    <div class="whyus-number">02</div>
+                    <h3 data-en="Full-Stack Delivery" data-zh="全栈交付能力">Full-Stack Delivery</h3>
+                    <p data-en="From requirements gathering to deployment and training — we handle the entire lifecycle. No need to coordinate multiple vendors." data-zh="从需求收集到部署和培训——我们处理整个生命周期。无需协调多个供应商。">
+                        From requirements gathering to deployment and training — we handle the entire lifecycle. No need to coordinate multiple vendors.
+                    </p>
+                </div>
+
+                <div class="whyus-card">
+                    <div class="whyus-number">03</div>
+                    <h3 data-en="Proven Tech Stack" data-zh="经过验证的技术栈">Proven Tech Stack</h3>
+                    <p data-en="We use battle-tested technologies (React, Node.js, PostgreSQL, Alibaba Cloud) that are widely adopted in China — ensuring long-term maintainability and easy hiring." data-zh="我们使用经过实战检验的技术（React、Node.js、PostgreSQL、阿里云），在中国广泛采用——确保长期可维护性和人才招聘便利。">
+                        We use battle-tested technologies (React, Node.js, PostgreSQL, Alibaba Cloud) that are widely adopted in China — ensuring long-term maintainability and easy hiring.
+                    </p>
+                </div>
+
+                <div class="whyus-card">
+                    <div class="whyus-number">04</div>
+                    <h3 data-en="Transparent Process" data-zh="透明的流程">Transparent Process</h3>
+                    <p data-en="Bi-weekly demos, daily progress updates, and full access to our project management board. You see exactly what we're building, every step of the way." data-zh="双周演示、每日进度更新，完全访问我们的项目管理看板。您能看到我们每一步在构建什么。">
+                        Bi-weekly demos, daily progress updates, and full access to our project management board. You see exactly what we're building, every step of the way.
+                    </p>
+                </div>
+
+                <div class="whyus-card">
+                    <div class="whyus-number">05</div>
+                    <h3 data-en="Post-Launch Partnership" data-zh="上线后的合作伙伴关系">Post-Launch Partnership</h3>
+                    <p data-en="We don't disappear after go-live. Our 30-day included support period and optional retainer ensure your platform keeps evolving with your business." data-zh="上线后我们不会消失。30天免费支持期和可选的持续服务合同，确保您的平台随业务一起演进。">
+                        We don't disappear after go-live. Our 30-day included support period and optional retainer ensure your platform keeps evolving with your business.
+                    </p>
+                </div>
+
+                <div class="whyus-card">
+                    <div class="whyus-number">06</div>
+                    <h3 data-en="Cost-Effective Delivery" data-zh="高性价比交付">Cost-Effective Delivery</h3>
+                    <p data-en="Competitive rates without compromising quality. We leverage open-source tools and cloud-native architecture to minimize infrastructure costs." data-zh="具有竞争力的价格，不牺牲质量。我们利用开源工具和云原生架构，最大限度降低基础设施成本。">
+                        Competitive rates without compromising quality. We leverage open-source tools and cloud-native architecture to minimize infrastructure costs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section id="cta" class="section section-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-en="Ready to Transform Your Logistics?" data-zh="准备好变革您的物流了吗？">Ready to Transform Your Logistics?</h2>
+                <p data-en="Let's discuss your project requirements and create a customized implementation plan." data-zh="让我们讨论您的项目需求，制定定制化的实施方案。">
+                    Let's discuss your project requirements and create a customized implementation plan.
+                </p>
+                <div class="cta-actions">
+                    <a href="https://www.freelancer.com/projects/logistics-shipping/China-Factory-Docking-Logistics-Upgrade/details" target="_blank" class="btn btn-primary btn-large">
+                        <span data-en="View on Freelancer" data-zh="在Freelancer上查看">View on Freelancer</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                    </a>
+                </div>
+                <div class="cta-meta">
+                    <div class="cta-meta-item">
+                        <span class="meta-label" data-en="Project Budget" data-zh="项目预算">Project Budget</span>
+                        <span class="meta-value">$25-50 USD/hr</span>
+                    </div>
+                    <div class="cta-meta-item">
+                        <span class="meta-label" data-en="Estimated Timeline" data-zh="预计工期">Estimated Timeline</span>
+                        <span class="meta-value" data-en="12 Weeks" data-zh="12周">12 Weeks</span>
+                    </div>
+                    <div class="cta-meta-item">
+                        <span class="meta-label" data-en="Response Time" data-zh="响应时间">Response Time</span>
+                        <span class="meta-value" data-en="Within 24 hours" data-zh="24小时内">Within 24 hours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">LogiSync</span>
+                </div>
+                <p class="footer-text" data-en="Professional Logistics Integration Solutions — China Factory Docking & Logistics Upgrade Proposal" data-zh="专业物流集成解决方案——中国工厂对接与物流升级提案">
+                    Professional Logistics Integration Solutions — China Factory Docking & Logistics Upgrade Proposal
+                </p>
+                <p class="footer-copyright">© 2026 LogiSync. <span data-en="All rights reserved." data-zh="版权所有。">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
