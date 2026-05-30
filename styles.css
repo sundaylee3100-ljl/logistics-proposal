@@ -1627,35 +1627,51 @@ img {
 }
 
 /* === ANIMATIONS === */
+/* Only animate elements that are NOT in the initial viewport */
 .fade-in {
-    opacity: 0;
-    transform: translateY(30px);
+    opacity: 1;
+    transform: translateY(0);
     transition: all 0.7s ease;
 }
 
-.fade-in.visible {
+.fade-in.animate {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.fade-in.animate.visible {
     opacity: 1;
     transform: translateY(0);
 }
 
 .slide-in-left {
-    opacity: 0;
-    transform: translateX(-30px);
+    opacity: 1;
+    transform: translateX(0);
     transition: all 0.7s ease;
 }
 
-.slide-in-left.visible {
+.slide-in-left.animate {
+    opacity: 0;
+    transform: translateX(-30px);
+}
+
+.slide-in-left.animate.visible {
     opacity: 1;
     transform: translateX(0);
 }
 
 .slide-in-right {
-    opacity: 0;
-    transform: translateX(30px);
+    opacity: 1;
+    transform: translateX(0);
     transition: all 0.7s ease;
 }
 
-.slide-in-right.visible {
+.slide-in-right.animate {
+    opacity: 0;
+    transform: translateX(30px);
+}
+
+.slide-in-right.animate.visible {
     opacity: 1;
     transform: translateX(0);
 }

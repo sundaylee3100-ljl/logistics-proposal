@@ -88,20 +88,20 @@ function applyLanguage(lang) {
 /* === SCROLL ANIMATIONS === */
 function initScrollAnimations() {
     const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0.05,
+        rootMargin: '50px 0px 0px 0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('visible');
-                // Don't unobserve — keep for re-triggering if needed
+                observer.unobserve(entry.target);
             }
         });
     }, observerOptions);
 
-    // Add animation classes to elements
+    // Elements to animate on scroll
     const animateElements = [
         ...document.querySelectorAll('.section-header'),
         ...document.querySelectorAll('.overview-card'),
@@ -117,16 +117,31 @@ function initScrollAnimations() {
     ];
 
     animateElements.forEach((el, index) => {
-        el.classList.add('fade-in');
-        // Stagger within groups
-        const staggerClass = `stagger-${(index % 5) + 1}`;
-        el.classList.add(staggerClass);
-        observer.observe(el);
+        // Check if element is already in viewport
+        const rect = el.getBoundingClientRect();
+        const inViewport = rect.top < window.innerHeight + 50;
+
+        if (inViewport) {
+            // Already visible — no animation needed
+            el.classList.add('fade-in', 'visible');
+        } else {
+            // Below fold — add animation
+            el.classList.add('fade-in', 'animate');
+            const staggerClass = `stagger-${(index % 5) + 1}`;
+            el.classList.add(staggerClass);
+            observer.observe(el);
+        }
     });
 
     // Also observe workflow steps
     document.querySelectorAll('.workflow-step').forEach(step => {
-        observer.observe(step);
+        const rect = step.getBoundingClientRect();
+        if (rect.top >= window.innerHeight + 50) {
+            step.classList.add('fade-in', 'animate');
+            observer.observe(step);
+        } else {
+            step.classList.add('fade-in', 'visible');
+        }
     });
 }
 
